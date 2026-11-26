@@ -1,0 +1,115 @@
+export const MOCK_PLANNERS = [
+  { id: 'pp-1', name: 'Neema Mwangi' },
+  { id: 'pp-2', name: 'Joseph Kileo' },
+  { id: 'pp-3', name: 'Fatuma Hassan' },
+  { id: 'pp-4', name: 'Emmanuel Nyoni' },
+];
+
+export const MOCK_TEAM_MEMBERS = [
+  { id: 'tm-1', name: 'Grace Mkumbo' },
+  { id: 'tm-2', name: 'David Mrema' },
+  { id: 'tm-3', name: 'Amina Saidi' },
+  { id: 'tm-4', name: 'Peter Lyimo' },
+  { id: 'tm-5', name: 'Rehema Kassim' },
+  { id: 'tm-6', name: 'Samwel Mushi' },
+];
+
+export const DICT_ANNUAL_PLANS = [
+  { id: 'plan-1', label: 'FY 2025/26 — Digital Transformation Programme' },
+  { id: 'plan-2', label: 'FY 2025/26 — Infrastructure Modernisation' },
+  { id: 'plan-3', label: 'FY 2025/26 — Cybersecurity Enhancement' },
+  { id: 'plan-4', label: 'FY 2024/25 — Core Systems Upgrade (Carry-over)' },
+];
+
+export const CATEGORY_ACTIVITIES = {
+  System: [
+    'Member Portal Enhancement',
+    'Core Banking Integration',
+    'HR/Payroll System Upgrade',
+    'Document Management System',
+  ],
+  Infrastructure: [
+    'Branch Network Expansion',
+    'Data Centre Cooling Upgrade',
+    'WAN Link Optimisation',
+    'Server Virtualisation',
+  ],
+  Security: [
+    'Penetration Testing Programme',
+    'SIEM Deployment',
+    'Identity & Access Management Audit',
+    'Disaster Recovery Exercise',
+  ],
+};
+
+/** registrationStatus: Draft | Not Started | Blocked only */
+export const initialRegistrations = [
+  {
+    id: 'reg-erp',
+    projectName: 'ERP Implementation',
+    category: 'System',
+    assignedPlanner: 'Neema Mwangi',
+    assignedPlannerId: 'pp-1',
+    status: 'Not Started',
+    dateRegistered: '2026-07-15',
+    description: 'Enterprise resource planning rollout for finance and HR modules.',
+    budget: 620000000,
+    teamMemberIds: ['tm-1', 'tm-2'],
+    registeredBy: 'Grace Mkumbo',
+    conceptNote: { name: 'erp-concept-note.pdf', size: 980000 },
+    egaLetter: { name: 'erp-ega-approval.pdf', size: 420000 },
+    planStatus: 'Approved',
+    planApprovedDate: '2026-08-01',
+    recommendationStatus: 'Recommended',
+    recommendationType: 'SDMM',
+    recommendationNotes: 'Approved for execution phase.',
+  },
+  {
+    id: 'reg-1',
+    projectName: 'NSSF Member Portal Upgrade',
+    category: 'System',
+    assignedPlanner: 'Neema Mwangi',
+    assignedPlannerId: 'pp-1',
+    status: 'Not Started',
+    dateRegistered: '2025-11-12',
+    description: 'Modernise the member self-service portal with mobile-first UX.',
+    budget: 450000000,
+    teamMemberIds: ['tm-1', 'tm-4'],
+    registeredBy: 'Grace Mkumbo',
+    conceptNote: { name: 'member-portal-concept-note.pdf', size: 1180000 },
+    egaLetter: { name: 'ega-approval-letter.pdf', size: 540000 },
+    feasibilityStudy: { name: 'portal-feasibility-study.pdf', size: 2100000 },
+    planStatus: 'Approved',
+    planApprovedDate: '2026-01-20',
+    recommendationStatus: 'Awaiting Recommendation',
+    recommendationType: null,
+    recommendationNotes: null,
+  },
+  {
+    id: 'reg-4',
+    projectName: 'Mwanza Data Centre Cooling Upgrade',
+    category: 'Infrastructure',
+    assignedPlanner: 'Neema Mwangi',
+    assignedPlannerId: 'pp-1',
+    status: 'Not Started',
+    dateRegistered: '2025-09-14',
+    description: 'Replace legacy CRAC units and improve monitoring.',
+    budget: 175000000,
+    planStatus: 'Approved',
+    planApprovedDate: '2025-11-05',
+    recommendationStatus: 'Recommended',
+    recommendationType: 'IDMM',
+    recommendationNotes: 'Project aligns with strategic digital modernisation priorities.',
+  },
+  {
+    id: 'reg-6',
+    projectName: 'Arusha Branch CCTV & Access Control',
+    category: 'Security',
+    assignedPlanner: 'Neema Mwangi',
+    assignedPlannerId: 'pp-1',
+    status: 'Not Started',
+    dateRegistered: '2026-01-18',
+    description: 'Upgrade physical security systems at Arusha branch.',
+    budget: 68000000,
+  },
+];
